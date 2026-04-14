@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gilgit Baltistan Tours</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#f4f4f4;
+}
+
+/* Hero Section */
+
+.hero{
+height:60vh;
+background-image:url("festival.jpg");
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+text-align:center;
+position:relative;
+}
+
+.hero::before{
+content:"";
+position:absolute;
+top:0;
+left:0;
+right:0;
+bottom:0;
+background:rgba(0,0,0,0.5);
+}
+
+.hero h1{
+position:relative;
+font-size:40px;
+}
+
+/* Events Section */
+
+.events{
+max-width:1100px;
+margin:auto;
+padding:50px 20px;
+}
+
+.events h2{
+text-align:center;
+margin-bottom:30px;
+color:#c9184a;
+}
+
+.container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+/* Event Card */
+
+.card{
+background:white;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+overflow:hidden;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card img{
+width:100%;
+height:180px;
+object-fit:cover;
+}
+
+.card h3{
+padding:15px;
+}
+
+.card p{
+padding:0 15px 20px 15px;
+color:#555;
+}
+
+/* Footer */
+
+.footer{
+background:black;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Hero -->
+
+<div class="hero">
+<h1>Gilgit-Baltistan Events</h1>
+</div>
+
+<!-- Events -->
+
+<section class="events">
+
+<h2>Famous Festivals & Events</h2>
+
+<div class="container">
+
+<div class="card">
+<img src="shandur.jpg">
+<h3>Shandur Polo Festival</h3>
+<p>The famous polo festival held at Shandur Pass between Gilgit and Chitral every year.</p>
+</div>
+
+<div class="card">
+<img src="navroz.jpg">
+<h3>Navroz Festival</h3>
+<p>Traditional celebration marking the start of spring in Gilgit-Baltistan.</p>
+</div>
+
+<div class="card">
+<img src="babusar.jpg">
+<h3>Babusar Cultural Festival</h3>
+<p>A festival celebrating local music, dance and culture.</p>
+</div>
+
+<div class="card">
+<img src="harvest.jpg">
+<h3>Harvest Festival</h3>
+<p>Celebration of harvest season with local food and traditions.</p>
+</div>
+
+<div class="card">
+<img src="winter.jpg">
+<h3>Winter Sports Festival</h3>
+<p>Winter festival including skiing, ice hockey and snow sports.</p>
+</div>
+
+<div class="card">
+<img src="tourism.jpg">
+<h3>Tourism Festival</h3>
+<p>An event promoting tourism and showcasing the beauty of Gilgit-Baltistan.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- Footer -->
+
+<div class="footer">
+<p>© 2026 Gilgit Baltistan Tours | Developed by Muhammad Naseem</p>
+</div>
+
+</body>
+</html>

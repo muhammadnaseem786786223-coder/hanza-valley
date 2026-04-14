@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> Gilgit-Baltistan Tours</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#f4f4f4;
+}
+
+/* Hero Background */
+
+.hero{
+height:60vh;
+background-image:url("gb.jfif"); 
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+text-align:center;
+position:relative;
+}
+
+.hero::before{
+content:"";
+position:absolute;
+top:0;
+left:0;
+right:0;
+bottom:0;
+background:rgba(0,0,0,0.5);
+}
+
+.hero h1{
+position:relative;
+font-size:40px;
+}
+
+.hero p{
+position:relative;
+font-size:18px;
+}
+
+/* Discover Section */
+
+.discover{
+max-width:1100px;
+margin:auto;
+padding:50px 20px;
+}
+
+.discover h2{
+text-align:center;
+margin-bottom:30px;
+color:#c9184a;
+}
+
+/* Cards */
+
+.container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+overflow:hidden;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card img{
+width:100%;
+height:180px;
+object-fit:cover;
+}
+
+.card h3{
+padding:15px;
+}
+
+.card p{
+padding:0 15px 20px 15px;
+color:#555;
+}
+
+/* Footer */
+
+.footer{
+background:black;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Hero Section -->
+
+<div class="hero">
+<div>
+<h1>Discover Gilgit-Baltistan</h1>
+<p>Explore the Most Beautiful Region of Pakistan</p>
+</div>
+</div>
+
+<!-- Discover Section -->
+
+<section class="discover">
+
+<h2>Top Places to Discover in GB</h2>
+
+<div class="container">
+
+<div class="card">
+<img src="Attabad-Lake-Hunza-Valley.jpg">
+<h3>Hunza Valley</h3>
+<p>Hunza is famous for its mountains, culture and stunning views.</p>
+</div>
+
+<div class="card">
+<img src="skd3.jfif">
+<h3>Skardu Valley</h3>
+<p>Skardu is the gateway to the world's highest mountains including K2.</p>
+</div>
+
+<div class="card">
+<img src="shigar.jfif">
+<h3>Shigar Valley</h3>
+<p>Shigar Valley is known for Shigar Fort and beautiful landscapes.</p>
+</div>
+
+<div class="card">
+<img src="khp.jfif">
+<h3>Khaplu Valley</h3>
+<p>Khaplu is famous for Khaplu Palace and Baltistan culture.</p>
+</div>
+
+<div class="card">
+<img src="attabad.jpg">
+<h3>Attabad Lake</h3>
+<p>A beautiful turquoise lake formed after a landslide in Hunza.</p>
+</div>
+
+<div class="card">
+<img src="Khu.jpg">
+<h3>Khunjerab Pass</h3>
+<p>The highest border crossing between Pakistan and China.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- Footer -->
+
+<div class="footer">
+<p>© 2026 Gilgit Baltistan Tours | Developed by Muhammad Naseem</p>
+</div>
+
+</body>
+</html>

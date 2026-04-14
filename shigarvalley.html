@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gilgit-Baltistan TOURS 2026</title>
+  <style>
+    .grid{
+    display:grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap:28px;
+  }
+
+  /* Card */
+  .card{
+    background:var(--card-bg);
+    border-radius:6px;
+    overflow:hidden;
+    box-shadow: 0 6px 18px rgba(30,30,30,0.06);
+    display:flex;
+    flex-direction:column;
+    transition:transform .25s ease, box-shadow .25s ease;
+  }
+  .card:hover{
+    transform:translateY(-6px);
+    box-shadow: 0 12px 30px rgba(30,30,30,0.12);
+  }
+
+  .card-img{
+    width:100%;
+    height:190px;
+    overflow:hidden;
+  }
+  .card-img img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+    transition:transform .6s ease;
+  }
+  .card:hover .card-img img{
+    transform:scale(1.05);
+  }
+
+  .card-body{
+    padding:18px 20px 24px;
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+  }
+
+  .card-title{
+    font-size:20px;
+    margin:0;
+    color:#222;
+    font-weight:700;
+    text-align:left;
+  }
+
+  .card-text{
+    font-size:14px;
+    color:var(--muted);
+    line-height:1.6;
+    flex:1; /* grow so button stays bottom */
+  }
+
+   .btn{
+    display:inline-block;
+    background:var(--accent);
+    color:#db2b2b;
+    padding:10px 16px;
+    border-radius:4px;
+    text-decoration:none;
+    font-weight:600;
+    letter-spacing:0.2px;
+    align-self:flex-start;
+  }
+
+  /* Responsive */
+  @media (max-width:1000px){
+    .grid{ grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width:620px){
+    body{ padding:20px 12px; }
+    .grid{ grid-template-columns: 1fr; gap:18px; }
+    .card-img{ height:220px; }
+  }
+  </style>
+</head>
+<body>
+  <!-- <div style="font-family:Arial, Helvetica, sans-serif; background:#ffffff; padding:30px; max-width:900px; margin:auto; border-radius:10px; box-shadow:0 5px 15px rgba(0,0,0,0.1); line-height:1.6;"> -->
+
+<h1 style="color:#c9184a; text-align: center;">Shigar Valley</h1>
+
+<p>
+Shigar Valley, located about 30–40 minutes from Skardu in Gilgit-Baltistan, Pakistan, is a breathtaking high-altitude valley and a key gateway to the Karakoram mountains, including K2. It is renowned for its lush agricultural landscape, the 400-year-old Shigar Serena Fort, and the historic Amburiq Mosque.
+</p>
+
+<h3 style="color:#c9184a; margin-top:20px;">Key Features and Attractions</h3>
+
+<p><b>Gateway to Giants:</b> The valley leads to the Baltoro Glacier, providing access to major mountaineering expeditions for K2, Broad Peak, and the Gasherbrum peaks.</p>
+
+<p><b>Shigar Fort (Fong Khar):</b> A 17th-century fort renovated into a luxurious heritage hotel and museum managed by Serena Hotels.</p>
+
+<p><b>Historical Sites:</b> The 14th-century Amburiq Mosque, which received a UNESCO award for conservation, is a major cultural highlight.</p>
+
+<p><b>Natural Beauty:</b> Known for its apple, apricot, pear, and walnut orchards, the valley also features the scenic Blind Lake and the nearby Sarfranga Cold Desert.</p>
+
+<p><b>Landscape:</b> The Shigar River, a tributary of the Indus River, flows through the valley, surrounded by the Karakoram mountain range.</p>
+
+<h3 style="color:#c9184a; margin-top:20px;">Visitor Information</h3>
+
+<p><b>Location:</b> About 170 km from Skardu to Askole, with Shigar town only 30–40 minutes drive from Skardu city.</p>
+
+<p><b>Best Time to Visit:</b> Spring (March–May) for fruit blossoms and Autumn (September–November) for colorful landscapes.</p>
+
+<p><b>Activities:</b> Hiking, mountaineering, photography, exploring historical sites, and sightseeing.</p>
+
+<p>
+Shigar is mainly inhabited by the Balti people, who are famous for their warm hospitality. Visitors can stay in places ranging from the luxurious Shigar Fort hotel to small local guest houses.
+</p>
+
+</div>
+<br><br>
+<div class="grid">
+      <!-- Card 1 -->
+      <article class="card">
+        <div class="card-img">
+          <img src="dosie.jfif" alt="Deosai National Park">
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Deosai National Park</h3>
+          <p class="card-text">Deosai is a high-altitude alpine plain situated at an average elevation. (Short intro text — replace with yours.)</p>
+          <a class="btn" href="#">More Details</a>
+        </div>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="card">
+        <div class="card-img">
+          <img src="chunda.jfif" alt="Chunda Valley">
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Chunda Valley</h3>
+          <p class="card-text">Chunda Valley, located in Skardu, Gilgit-Baltistan, Pakistan. (Short intro text — replace with yours.)</p>
+          <a class="btn" href="#">More Details</a>
+        </div>
+      </article>
+
+      <!-- Card 3 -->
+      <article class="card">
+        <div class="card-img">
+          <img src="bashow.jfif" alt="Basho Valley">
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Basho Valley</h3>
+          <p class="card-text">Basho Valley is located in Skardu District, Gilgit-Baltistan, Pakistan. (Short intro text — replace with yours.)</p>
+          <a class="btn" href="#">More Details</a>
+        </div>
+      </article>
+      <!-- Card 4 -->
+<article class="card">
+  <div class="card-img">
+    <img src="shigar.jfif" alt="Shigar Valley">
+  </div>
+  <div class="card-body">
+    <h3 class="card-title">Shigar Valley</h3>
+    <p class="card-text">Shigar Valley is famous for beautiful landscapes and historic Shigar Fort.</p>
+    <a class="btn" href="#">More Details</a>
+  </div>
+</article>
+
+<!-- Card 5 -->
+<article class="card">
+  <div class="card-img">
+    <img src="satpara.jfif" alt="Satpara Lake">
+  </div>
+  <div class="card-body">
+    <h3 class="card-title">Satpara Lake</h3>
+    <p class="card-text">Satpara Lake is a natural lake near Skardu supplying water to the city.</p>
+    <a class="btn" href="#">More Details</a>
+  </div>
+</article>
+
+<!-- Card 6 -->
+<article class="card">
+  <div class="card-img">
+    <img src="skardu1.jfif" alt="Shangrila Resort">
+  </div>
+  <div class="card-body">
+    <h3 class="card-title">Shangrila Resort</h3>
+    <p class="card-text">A famous tourist resort also known as Heaven on Earth.</p>
+    <a class="btn" href="#">More Details</a>
+  </div>
+</article>
+
+<!-- Card 7 -->
+<article class="card">
+  <div class="card-img">
+    <img src="upper.jfif" alt="Kachura Lake">
+  </div>
+  <div class="card-body">
+    <h3 class="card-title">Kachura Lake</h3>
+    <p class="card-text">Kachura Lake is known for its crystal clear blue water.</p>
+    <a class="btn" href="#">More Details</a>
+  </div>
+</article>
+
+<!-- Card 8 -->
+<article class="card">
+  <div class="card-img">
+    <img src="mantoka.jfif" alt="Manthoka Waterfall">
+  </div>
+  <div class="card-body">
+    <h3 class="card-title">Manthoka Waterfall</h3>
+    <p class="card-text">One of the most beautiful waterfalls in Gilgit-Baltistan.</p>
+    <a class="btn" href="#">More Details</a>
+  </div>
+</article>
+
+<!-- Card 9 -->
+<article class="card">
+  <div class="card-img">
+    <img src="katpana.jfif" alt="Katpana Desert">
+  </div>
+  <div class="card-body">
+    <h3 class="card-title">Katpana Desert</h3>
+    <p class="card-text">Katpana Desert is the famous cold desert of Skardu.</p>
+    <a class="btn" href="#">More Details</a>
+  </div>
+</article>
+    </div>
+  </div>
+
+</body>
+</html>

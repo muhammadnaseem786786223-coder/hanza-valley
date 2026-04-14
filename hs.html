@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hunza Valley Tours — See Pakistan</title>
+
+
+  <link rel="stylesheet" href="bb.css">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome (icons) -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+  <style>
+    :root{
+      --accent: #0ea5a3;
+      --accent-dark: #0b7280;
+      --muted: #6b7280;
+      --card-bg: rgba(255,255,255,0.9);
+    }
+
+    body{
+      background: #c57c7c;
+      
+      
+      
+      color: #111827;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+
+    /* top info strip */
+    .top-strip{
+      background: linear-gradient(90deg,#0ea5a3,#7c3aed);
+      color: #a82323;
+      padding: .35rem 0;
+      font-weight:600;
+    }
+
+    /* navbar */
+    .navbar-brand img{ height:56px; width:auto; object-fit:contain; }
+    .search-input{
+      max-width: 320px;
+    }
+
+    /* hero */
+    .hero{
+      background: linear-gradient(180deg, rgba(14,165,163,0.06), rgba(124,58,237,0.02));
+      padding: 3.5rem 0;
+    }
+    .hero-title{
+      font-size: clamp(1.6rem, 3.5vw, 3rem);
+      font-weight:700;
+      color: #0f172a;
+    }
+    .hero-sub{
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    /* tour cards */
+    .tour-card{
+      border: none;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 8px 26px rgba(15,23,42,0.06);
+      background: linear-gradient(180deg, #a55252, #2e6194);
+      min-height: 220px;
+      display:flex;
+      flex-direction:column;
+      justify-content:space-between;
+      padding: 1rem;
+      background-image: url(Cherry-.jpg);
+    }
+    .tour-card h5{ color: #063244; font-weight:700; }
+    .tour-card p{ color: #374151; margin-bottom: .5rem; }
+
+    /* big content area */
+    .content h1{ font-size: clamp(1.4rem, 2.6vw, 2rem); }
+    .content p{ line-height:1.7; color:#374151; }
+
+    /* CTA buttons */
+    .btn-accent{
+      background: linear-gradient(90deg,#0ea5a3,#7c3aed);
+      color: #fff;
+      border: none;
+      box-shadow: 0 10px 22px rgba(124,58,237,0.12);
+    }
+
+    footer{
+      background: #f8fafc;
+      padding: 2rem 0;
+      margin-top: 3rem;
+    }
+
+    /* small screens adjustments */
+    @media (max-width: 575px){
+      .hero{ padding: 2rem 0; }
+      .search-input{ max-width: 100%; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top info strip -->
+  <div class="top-strip">
+    <div class="container d-flex justify-content-center">
+      <div>For information please call: <strong>+92 312 9546046</strong></div>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-white bg-white shadow-sm sticky-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+        <img src="seepakistan-logo.png" alt="See Pakistan logo">
+        <span class="fw-bold">See Pakistan Tours</span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Deal</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Destinations</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+
+          <!-- tours type select -->
+          <li class="nav-item ms-2">
+            <select class="form-select form-select-sm">
+              <option selected>Tours type</option>
+              <option>1 day tours</option>
+              <option>3 day tours</option>
+              <option>Foreign tours</option>
+            </select>
+          </li>
+
+          <!-- help select -->
+          <li class="nav-item ms-2">
+            <select class="form-select form-select-sm">
+              <option selected>Help</option>
+              <option>Track Order</option>
+              <option>Contact Us</option>
+              <option>Returns</option>
+              <option>FAQ</option>
+            </select>
+          </li>
+
+          <!-- search + icons -->
+          <li class="nav-item ms-3">
+            <form class="d-flex align-items-center">
+              <input class="form-control form-control-sm search-input" type="search" placeholder="search for product" aria-label="Search">
+              <button class="btn btn-sm btn-outline-secondary ms-2" type="submit"><i class="fa fa-search"></i></button>
+            </form>
+          </li>
+
+          <li class="nav-item d-flex ms-3">
+            <a class="nav-link" href="#" title="Profile"><i class="fa-regular fa-user"></i></a>
+            <a class="nav-link" href="#" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6">
+          <div class="hero-title">HANZA (Hunza) VALLEY TOURS</div>
+          <p class="hero-sub mb-3">Best Hunza tour packages 2025 — Cherry Blossom, Attabad Lake, Baltit & Altit Forts, Passu Cones and more.</p>
+          <div class="d-flex gap-2">
+            <a class="btn btn-accent btn-lg" href="#">See Packages</a>
+            <a class="btn btn-outline-secondary btn-lg" href="#">Contact Us</a>
+          </div>
+        </div>
+
+        <div class="col-lg-6 text-center">
+          <!-- placeholder image or first image -->
+          <img src="Destination-Hunza-Valley.jpg" alt="Hunza" class="img-fluid rounded" style="max-height:300px; object-fit:cover;">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PACKAGES GRID (responsive) -->
+  <section class="py-5">
+    <div class="container">
+      <h2 class="mb-4">Popular Hunza Packages</h2>
+
+      <div class="row g-4">
+        <!-- card 1 -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="tour-card p-3">
+            <div>
+              <h5>Cherry Blossom Hunza & Nagar (BY AIR)</h5>
+              <p class="mb-2">8 Days / 7 Nights — Hunza, Nagar & Naltar Valley Cherry Blossom Tour</p>
+            </div>
+            <div class="d-flex justify-content-between align-items-center mt-3">
+              <small class="text-muted">From Islamabad / Rawalpindi</small>
+              <a class="btn btn-sm btn-accent" href="#">Book</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- card 2 -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="tour-card p-3">
+            <div>
+              <h5>Hunza, Minapin & Nagar (Cherry)</h5>
+              <p class="mb-2 " >7 Days / 6 Nights — Minapin & Nagar Valley</p>
+            </div>
+            <div class="d-flex justify-content-between align-items-center mt-3">
+              <small class="text-muted">Customizable</small>
+              <a class="btn btn-sm btn-accent" href="#">Book</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- card 3 -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="tour-card p-3">
+            <div>
+              <h5>Hunza, Attabad Lake & Hopper (BY AIR)</h5>
+              <p class="mb-2">6 Days / 5 Nights — Attabad & Hopper</p>
+            </div>
+            <div class="d-flex justify-content-between align-items-center mt-3">
+              <small class="text-muted">Family Friendly</small>
+              <a class="btn btn-sm btn-accent" href="#">Book</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- more cards (repeatable) -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="tour-card p-3">
+            <div>
+              <h5>Hunza, Hopper & Naltar (BY AIR)</h5>
+              <p class="mb-2">5 Days / 4 Nights</p>
+            </div>
+            <div class="d-flex justify-content-between align-items-center mt-3">
+              <small class="text-muted">Adventure</small>
+              <a class="btn btn-sm btn-accent" href="#">Book</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="tour-card p-3">
+            <div>
+              <h5>Fairy Meadows & Hunza (BY AIR)</h5>
+              <p class="mb-2">7 Days / 6 Nights — Beautiful alpine trek</p>
+            </div>
+            <div class="d-flex justify-content-between align-items-center mt-3">
+              <small class="text-muted">Trek</small>
+              <a class="btn btn-sm btn-accent" href="#">Book</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- last example -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="tour-card p-3">
+            <div>
+              <h5>Hunza Family Group Tour</h5>
+              <p class="mb-2">Family packages & group discounts available</p>
+            </div>
+            <div class="d-flex justify-content-between align-items-center mt-3">
+              <small class="text-muted">Discounts</small>
+              <a class="btn btn-sm btn-accent" href="#">Enquire</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAIN CONTENT (text-heavy, responsive columns) -->
+  <section class="content pb-5">
+    <div class="container">
+      <div class="row">
+        <main class="col-lg-8">
+          <!-- large text content (trimmed here) -->
+          <h1>Hunza Valley Tours 2025 With Affordable Packages</h1>
+          <p>Hunza Valley tours are one of the most sought-after experiences in northern Pakistan. Under the shadows of mighty mountains, Hunza lies in Gilgit-Baltistan and provides breathtaking natural scenery, culture, and hospitality.</p>
+
+          <h3>Places To Visit</h3>
+          <ul>
+            <li>Baltit Fort</li>
+            <li>Borith Lake</li>
+            <li>Rakaposhi View Point</li>
+            <li>Altit Fort</li>
+            <li>Attabad Lake</li>
+            <li>Karimabad Market</li>
+            <li>Passu Cones and Glacier</li>
+            <li>Rush Lake</li>
+            <li>Khunjerab Pass</li>
+          </ul>
+
+          <h3>Why choose us?</h3>
+          <p>We provide transportation, comfortable accommodation, guided tours, and customizable itineraries. We also arrange special honeymoon and family packages.</p>
+        </main>
+
+        <aside class="col-lg-4">
+          <div class="card p-3 mb-3">
+            <h5>Contact / Enquiry</h5>
+            <p class="mb-1"><i class="fa fa-phone me-2"></i> +92 312 9546046</p>
+            <p class="mb-1"><i class="fa fa-envelope me-2"></i> info@example.com</p>
+            <a href="#" class="btn btn-accent w-100 mt-2">WhatsApp Us</a>
+          </div>
+
+          <div class="card p-3">
+            <h6>Quick Links</h6>
+            <ul class="list-unstyled mb-0">
+              <li><a href="#">Hunza Packages</a></li>
+              <li><a href="#">Book Now</a></li>
+              <li><a href="#">Faq</a></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-4 bg-light">
+    <div class="container text-center">
+      <h3>Want to learn more? We're here to help.</h3>
+      <p class="mb-3">Call or WhatsApp us for a custom itinerary and discounts for early bookings.</p>
+      <a href="#" class="btn btn-accent btn-lg me-2"><i class="fa fa-whatsapp me-2"></i>WhatsApp Us</a>
+      <a href="#" class="btn btn-outline-secondary btn-lg">Email Us</a>
+    </div>
+  </section>
+
+  <!-- footer -->
+  <footer>
+    <div class="container">
+      <div class="row">
+        <div class="col-md-8">
+          <p class="mb-1">© <span id="year"></span> See Pakistan Tours. All rights reserved.</p>
+          <p class="text-muted small mb-0">Disclaimer: Tour details are subject to availability and changes.</p>
+        </div>
+        <div class="col-md-4 text-md-end">
+          <a href="https://www.knowledgegate.in/" target="_blank">knowledgegate</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+  <!-- Bootstrap JS bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

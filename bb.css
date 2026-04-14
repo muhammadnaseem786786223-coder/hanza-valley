@@ -1,0 +1,209 @@
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* TOP BLACK BAR */
+.heading{
+    width:100%;
+    background:black;
+    padding:20px 0;
+    text-align:center;
+    color:white;
+}
+
+/* HEADER */
+.header{
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 5%;
+    box-shadow:0px 2px 10px #ccc;
+    flex-wrap:wrap;
+}
+
+.headerleft{
+    display:flex;
+    align-items:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.menu ul{
+    display:flex;
+    gap:20px;
+    list-style:none;
+    flex-wrap:wrap;
+}
+
+.menu ul li a{
+    text-decoration:none;
+    font-weight:bold;
+    color:black;
+    font-size:14px;
+}
+
+/* RIGHT SIDE */
+.headerRight{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.headerRight form{
+    display:flex;
+    border:1px solid #ccc;
+}
+
+.headerRight form input{
+    border:none;
+    padding:5px 10px;
+}
+
+.headerRight form button{
+    border:none;
+    background:transparent;
+    padding:5px 10px;
+    cursor:pointer;
+}
+
+/* HERO IMAGE */
+.mian{
+    background-image:url(Destination-Hunza-Valley.jpg);
+    background-size:cover;
+    background-position:center;
+    width:90%;
+    height:400px;
+    margin:30px auto;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+}
+
+/* TOUR SECTIONS COMMON STYLE */
+.row1, .row2, .row3, .row4, .row5, .row6{
+    width:90%;
+    margin:30px auto;
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+/* CARD STYLE */
+.row1c1,.row1c2,.row1c3,
+.row2c1,.row2c2,.row2c3,
+.row3c1,.row3c2,.row3c3,
+.row4c1,.row4c2,.row4c3,
+.row5c1,.row5c2,.row5c3,
+.row6c1,.row6c2{
+    flex:1 1 30%;
+    height:200px;
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:white;
+    padding:15px;
+}
+
+/* GROUP IMAGE */
+.allah{
+    width:90%;
+    height:200px;
+    margin:30px auto;
+    background:url(group.jpg);
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:white;
+}
+
+/* CONTENT SECTION */
+.muhammad{
+    width:90%;
+    margin:30px auto;
+}
+
+.row7{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.row7c1{
+    flex:1 1 65%;
+}
+
+.row7c2{
+    flex:1 1 30%;
+    min-height:300px;
+    background:url(summ.jpg);
+    background-size:cover;
+    background-position:center;
+}
+
+/* CTA SECTION */
+.hassan{
+    width:100%;
+    padding:60px 20px;
+    background:#2bb7e2;
+    text-align:center;
+    border-radius:10px;
+    color:white;
+}
+
+.abbas{
+    margin-bottom:20px;
+}
+
+/* ========================= */
+/* 📱 MOBILE RESPONSIVE */
+/* ========================= */
+
+@media(max-width:768px){
+
+    .header{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+    .menu ul{
+        flex-direction:column;
+        gap:10px;
+    }
+
+    .row1c1,.row1c2,.row1c3,
+    .row2c1,.row2c2,.row2c3,
+    .row3c1,.row3c2,.row3c3,
+    .row4c1,.row4c2,.row4c3,
+    .row5c1,.row5c2,.row5c3,
+    .row6c1,.row6c2{
+        flex:1 1 100%;
+    }
+
+    .row7{
+        flex-direction:column;
+    }
+
+    .row7c2{
+        min-height:200px;
+    }
+
+    .mian{
+        height:250px;
+        text-align:center;
+    }
+}
